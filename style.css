@@ -1,11 +1,8 @@
 html, body{
   height:100%;
+  font-size: 18pt;
   font-family:Arial;
   margin:0 auto;
-}
-
-div{
-  background-color: aliceblue;
 }
 
 .container{
@@ -43,6 +40,10 @@ a{
   text-decoration: none;
 }
 
+div img{
+  height: 300px;
+  width: 400px;
+}
 #banner{
   background-color:blue;
   color:white;
