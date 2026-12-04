@@ -43,6 +43,7 @@ a{
 div img{
   height: 300px;
   width: 400px;
+  align-items: center;
 }
 #banner{
   background-color:blue;
@@ -62,4 +63,7 @@ div img{
   background-color:blue;
   color:white;
   padding:20px;
+}
+#background2{
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQekqv0Ahmd0togDKKfjf33RnoUYfxecg7cAX-2c7nVcw&s=10"); 
 }
