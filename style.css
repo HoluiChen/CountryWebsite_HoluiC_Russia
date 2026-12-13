@@ -1,12 +1,15 @@
-html, body{
-  height:100%;
-  font-size: 18pt;
-  font-family:Arial;
-  margin:0 auto;
+html, body {
+  margin: 0;
+  padding: 0;
+  font-size: 17px;
+  font-family: Arial;
+  color: #1e293b;
+  background-image:url("https://assets.carnegieendowment.org/_/eyJrZXkiOiJzdGF0aWMvbWVkaWEvaW1hZ2VzL2lTdG9jay0xNzEyODkzNzAuanBnIn0=");
 }
 
-.container{
+.container {
   display: flex;
+  flex-wrap: wrap;
 }
 
 .column{
@@ -18,52 +21,101 @@ html, body{
   justify-content: center;
 }
 
+#banner {
+  background: linear-gradient(#0039a6, #002366);
+  color: #ffffff;
+  padding: 24px;
+  text-align: center;
+  border-bottom: 5px solid #d52b1e;
+}
+
+#banner h1 {
+  margin:8px;
+}
+
+#banner p {
+  margin: 0;
+}
+
 .container div{
   flex:1;
 }
-nav{
-  padding:5px;
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dbe2ea;
+  box-shadow: 0 2px 6px rgb(0, 0, 0);
 }
-nav a{
-  flex: 2;
-  text-align:center;
-  padding:10px;
-  transition:0.5s
+
+nav a {
+  flex: 1 ;
+  text-align: center;
+  padding:18px;
+  color: #0039a6;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+  transition: 0.5s
 }
-nav a:hover{
-    background-color:rgb(0, 255, 213);
-    color:white;
-    transition:0.5s;
+
+nav a:hover {
+  background-color: #eef4ff;
+  color: #d52b1e;
+  border-bottom-color: #d52b1e;
+  transition: 0.5s
+}
+
+#body {
+  margin: 0;
+  padding: 24px;
+}
+
+.card {
+  background-color:#f7f5f0;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgb(15, 23, 42);
+  border: 1px solid #e2e8f0;
 }
 
 a{
   text-decoration: none;
 }
 
-div img{
-  height: 300px;
-  width: 400px;
-  align-items: center;
-}
-#banner{
-  background-color:blue;
-  color:white;
-  padding:20px;
+div img, .card img {
+  width: 300;
+  height: 300;
+  margin: 0 ;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgb(0, 0, 0);
 }
 
-#body{
-  padding:50px;
+#links {
+  margin: 32px;
+  padding: 24px;
+  background-color: #ffffff;
+  color:black;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
 }
 
-#links{
-  padding:50px;
+#links a {
+  color: #0039a6;
+  text-decoration: none;
 }
 
-#footer{
-  background-color:blue;
-  color:white;
-  padding:20px;
+#links a:hover {
+  color: #d52b1e;
+  text-decoration: underline;
 }
-#background2{
-  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQekqv0Ahmd0togDKKfjf33RnoUYfxecg7cAX-2c7nVcw&s=10"); 
+
+#footer {
+  background-color: #0039a6;
+  font-size:24px;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 24px;
+  border-top: 4px solid #d52b1e;
 }
